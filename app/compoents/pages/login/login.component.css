@@ -1,0 +1,23 @@
+main{
+  min-height: 94vh;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+form{
+  width: 50%;
+}
+
+.title{
+    margin-bottom: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.title h1{
+    font-size: 50px;
+}

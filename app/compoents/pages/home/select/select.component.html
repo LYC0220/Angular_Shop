@@ -1,0 +1,29 @@
+<section>
+  <mat-form-field>
+    <mat-label>商品類型</mat-label>
+    <mat-select (selectionChange)="onTypeChange($event.value)" value="全部商品">
+      <mat-option value="全部商品">全部商品</mat-option>
+      <mat-option value="熱門商品">熱門商品</mat-option>
+    </mat-select>
+  </mat-form-field>
+
+  <mat-form-field>
+    <mat-label>排序方式</mat-label>
+    <mat-select (selectionChange)="onSortChange($event.value)" value="上架時間">
+      <mat-option value="上架時間">上架時間</mat-option>
+      <mat-option value="價格由低到高">價格由低到高</mat-option>
+      <mat-option value="價格由高到低">價格由高到低</mat-option>
+      <mat-option value="銷量由低到高">銷量由低到高</mat-option>
+      <mat-option value="銷量由高到低">銷量由高到低</mat-option>
+    </mat-select>
+  </mat-form-field>
+
+  <div class="slider-container">
+    <b style="margin-right: 10px; color: gray;">價格範圍 :</b>
+    <mat-slider min="0" max="90000" discrete >
+      <input [(ngModel)]="minPrice" matSliderStartThumb>
+      <input [(ngModel)]="maxPrice" matSliderEndThumb>
+    </mat-slider>
+    <button type="button" class="btn btn-secondary btn-sm" (click)="emitFilter()">套用</button>
+  </div>
+</section>

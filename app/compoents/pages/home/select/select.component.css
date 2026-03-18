@@ -1,0 +1,54 @@
+section{
+    box-sizing: border-box;
+    display: flex;
+
+    width: 900px;
+    margin-left: 85px;
+}
+
+mat-form-field{
+    border-radius: 10px;
+    margin-right: 10px;
+    width: 250px;
+}
+
+.slider-container{
+  margin-left: 10px;
+  box-sizing: border-box;
+  padding: 10px;
+
+  height: 55px;
+  width: 700px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: rgb(245, 245, 245);
+
+  border-top-left-radius: 10px;
+  border-top-left-radius: 10px;
+  border-bottom: black 0.5px solid;
+
+}
+
+mat-slider {
+  width: 320px;
+}
+
+.slider-container button{
+  margin-left: 10px;
+}
+
+@media (max-width: 1250px) {
+
+  section{
+    flex-wrap: wrap;
+  }
+
+  mat-form-field{
+    width: 500px;
+  }
+
+  .slider-container{
+    display: none;
+  }
+}

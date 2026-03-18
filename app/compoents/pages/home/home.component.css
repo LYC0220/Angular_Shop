@@ -1,0 +1,37 @@
+section{
+  margin-left: 60px;
+  padding: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: start;
+  align-items: start;
+  
+}
+
+mat-card {
+  margin: 15px;
+  min-width: 250px;
+  max-width: 250px;
+  height: 450px;
+
+  transition: 0.1s ease;
+}
+
+mat-card:hover{
+  transform: scale(1.01);
+  border-color: black;
+  cursor: pointer;
+}
+
+mat-card-header{
+  height: 100px;
+}
+
+mat-card-content {
+  color: rgb(255, 0, 0);
+}
+
+mat-card-actions button{
+  font-size: smaller;
+}
+

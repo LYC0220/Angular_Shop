@@ -1,0 +1,42 @@
+<main class="form-signin w-50 m-auto">
+  <form #loginForm="ngForm" (ngSubmit)="login(loginForm)">
+    <div class="title" style="margin-right:40px ;"> 
+        <svg xmlns="http://www.w3.org/2000/svg" width="100" height="50" fill="currentColor" class="bi bi-box-seam" viewBox="0 0 16 16">
+            <path d="M8.186 1.113a.5.5 0 0 0-.372 0L1.846 3.5l2.404.961L10.404 2zm3.564 1.426L5.596 5 8 5.961 14.154 3.5zm3.25 1.7-6.5 2.6v7.922l6.5-2.6V4.24zM7.5 14.762V6.838L1 4.239v7.923zM7.443.184a1.5 1.5 0 0 1 1.114 0l7.129 2.852A.5.5 0 0 1 16 3.5v8.662a1 1 0 0 1-.629.928l-7.185 2.874a.5.5 0 0 1-.372 0L.63 13.09a1 1 0 0 1-.63-.928V3.5a.5.5 0 0 1 .314-.464z"/>
+        </svg>
+        <h1>AngularShop</h1>
+    </div>
+    
+    <div class="form-floating mb-3">
+        <input type="email" 
+            class="form-control" 
+            id="email" 
+            placeholder="name@example.com"
+            name="email"
+            [(ngModel)]="email"
+            required>
+        <label for="email">電子郵件</label>
+    </div>
+
+    <div class="form-floating mb-3">
+        <input type="password" 
+            class="form-control" 
+            id="password" 
+            placeholder="密碼"
+            name="password"
+            [(ngModel)]="password"
+            required>
+        <label for="password">密碼</label>
+    </div>
+
+    <!-- <div class="form-check text-start my-3">
+        <input class="form-check-input" 
+            type="checkbox" 
+            value="remember-me" 
+            id="checkDefault">
+        <label class="form-check-label" for="checkDefault"> 記住帳號</label>
+    </div> -->
+
+    <button class="btn btn-dark w-100 py-2" type="submit">登入</button>
+  </form>
+</main>

@@ -1,0 +1,92 @@
+<form #shopForm="ngForm" (ngSubmit)="onSubmit(shopForm)">
+    <mat-card class="example-card-1" appearance="outlined">
+        <img mat-card-image src="../../../../../assets/商品照片.png" alt="Photo of a Shiba Inu">
+        <mat-card-content>
+            <div class="s_img_div">
+                <img class="s_img" src="../../../../../assets/商品照片.png" alt="Photo of a Shiba Inu">
+                <img class="s_img" src="../../../../../assets/商品照片.png" alt="Photo of a Shiba Inu">
+                <img class="s_img" src="../../../../../assets/商品照片.png" alt="Photo of a Shiba Inu">    
+                <img class="s_img" src="../../../../../assets/商品照片.png" alt="Photo of a Shiba Inu">
+                <img class="s_img" src="../../../../../assets/商品照片.png" alt="Photo of a Shiba Inu">
+            </div>
+
+        </mat-card-content>
+    </mat-card>
+    <mat-card class="example-card-2" appearance="outlined">
+        <mat-card-header>
+            <mat-card-title class="fs-1 mb-3">{{shop?.name}}</mat-card-title>
+            <mat-card-subtitle class="fs-5"><span>⭐{{shop?.rating}}</span><span>已售出:{{shop?.sell}}</span></mat-card-subtitle>
+        </mat-card-header>
+        <mat-card-content>
+
+            <!-- 價格 -->
+            <div class="price_div"><b>${{shop?.price}}</b></div>
+
+            <!-- 運送選擇 -->
+            <div class="from_div_1">
+                <mat-radio-group  name="shipping" [(ngModel)]="formData.shipping">
+                    <b class="form_b">運送選擇</b>
+                    <mat-radio-button value="全家">全家</mat-radio-button>
+                    <mat-radio-button value="7-ELEVEN">7-ELEVEN</mat-radio-button>
+                    <mat-radio-button value="萊爾富">萊爾富</mat-radio-button>
+                    <mat-radio-button value="OK Mart">OK Mart</mat-radio-button>
+                </mat-radio-group>
+                <div>了解更多</div>
+            </div>
+
+            <mat-divider> </mat-divider> 
+
+             <!-- 服務保障 -->
+            <div class="from_div_2">
+                <b class="form_b">服務保障</b>
+                <b>相關資訊.....</b>
+            </div>
+
+            <mat-divider> </mat-divider>    
+
+            <!-- 現貨選擇 -->
+            <div class="from_div_3">
+                <b class="form_b">現貨選擇</b>
+                <div class="button_box_1">
+                    @for(type_ of shop?.types; track $index){
+                        <input
+                        type="radio"
+                        class="btn-check"
+                        name="selectedType"
+                        id="{{ type_ }}"
+                        [value]="type_"
+                        [(ngModel)]="formData.selectedType"
+                        autocomplete="off"
+                        >
+                        <label class="btn btn-outline-secondary m-1 w-25" for="{{type_}}">{{type_}}</label>
+                    }
+                </div>
+            </div>
+
+            <mat-divider> </mat-divider>   
+
+            <!-- 數量選擇 -->
+            <div class="from_div_4">
+                <b class="form_b">數量選擇</b>
+                <input
+                type="number"
+                min="1"
+                name="quantity"
+                [(ngModel)]="formData.quantity"
+                class="ms-2"
+                >
+            </div>
+
+            <mat-divider> </mat-divider>   
+
+             <!-- 按鈕 -->
+            <div class="from_div_5">
+                <div class="button_box_2">
+                    <button type="button" class="btn btn-outline-secondary m-1 w-25">加入購物車</button>
+                    <button type="submit" class="btn btn-secondary m-1 w-25">直接購買</button>
+                </div>
+            </div>
+
+        </mat-card-content>
+    </mat-card>
+</form>

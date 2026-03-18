@@ -1,0 +1,83 @@
+<mat-drawer-container class="layout-container">
+  <!-- 左邊選單 -->
+  <mat-drawer mode="side" opened class="side-nav">
+    <mat-toolbar class="d-flex justify-content-center fs-3 TITLE"><b [routerLink]="['/home']">AngularShop</b></mat-toolbar>
+    
+    <mat-accordion multi="true" >
+
+      <mat-expansion-panel [expanded]="true">
+        <mat-expansion-panel-header>
+          <mat-panel-title> 
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-bag" viewBox="0 0 20 16">
+              <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z"/>
+            </svg>
+            產品分類 
+          </mat-panel-title>
+        </mat-expansion-panel-header>
+        <mat-nav-list>
+          <a mat-list-item [routerLink]="['/home', 'all']">全部</a>
+          <a mat-list-item [routerLink]="['/home', 'electronics']">電子產品</a>
+          <a mat-list-item [routerLink]="['/home', 'clothes']">服飾</a>
+          <a mat-list-item [routerLink]="['/home', 'food']">食品</a>
+          <a mat-list-item [routerLink]="['/home', 'pet']">寵物用品</a>
+          <a mat-list-item [routerLink]="['/home', 'car']">汽車配件</a>
+          <a mat-list-item [routerLink]="['/home', 'book']">書籍雜誌</a>
+          <a mat-list-item [routerLink]="['/home', 'toy']">玩具</a>
+          <a mat-list-item [routerLink]="['/home', 'house']">居家生活</a>
+        </mat-nav-list>
+      </mat-expansion-panel>
+
+      <!-- 其他分類 -->
+      <mat-expansion-panel>
+        <mat-expansion-panel-header>
+          <mat-panel-title> 
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-cart" viewBox="0 0 20 16">
+              <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l1.313 7h8.17l1.313-7zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2"/>
+            </svg>
+            購物
+          </mat-panel-title>
+        </mat-expansion-panel-header>
+        <mat-nav-list>
+          <a mat-list-item [routerLink]="['/shopcar']">我的購物車</a>
+          <a mat-list-item [routerLink]="['/shopcar']">收藏清單</a>
+        </mat-nav-list>
+      </mat-expansion-panel>
+
+      <mat-expansion-panel>
+        <mat-expansion-panel-header>
+          <mat-panel-title>
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-person" viewBox="0 0 20 16">
+              <path d="M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6m2-3a2 2 0 1 1-4 0 2 2 0 0 1 4 0m4 8c0 1-1 1-1 1H3s-1 0-1-1 1-4 6-4 6 3 6 4m-1-.004c-.001-.246-.154-.986-.832-1.664C11.516 10.68 10.289 10 8 10s-3.516.68-4.168 1.332c-.678.678-.83 1.418-.832 1.664z"/>
+            </svg>
+            帳號 
+          </mat-panel-title>
+        </mat-expansion-panel-header>
+        <mat-nav-list>
+          <a mat-list-item [routerLink]="['/login']">會員登入</a>
+          <a mat-list-item [routerLink]="['/login']">會員中心</a>
+          <a mat-list-item [routerLink]="['/login']">訂單紀錄</a>
+          <a mat-list-item [routerLink]="['/login']">會員登出</a>
+        </mat-nav-list>
+      </mat-expansion-panel>
+      
+    </mat-accordion>
+
+  </mat-drawer>
+
+  <!-- 右邊主要畫面 -->
+  <mat-drawer-content>
+    <mat-toolbar class="d-flex">
+      <nav class="navbar bg-body-tertiary mx-100">
+        <form class="d-flex ms-4" role="search">
+            <input class="form-control m-1 SelectInput" type="search" placeholder="輸入相關資訊查詢商品" aria-label="Search"/>
+            <button class="btn btn-outline-dark m-1" type="submit">搜尋</button>
+        </form>
+      </nav>
+    </mat-toolbar>
+
+    <div class="main-content">
+      <router-outlet></router-outlet>
+    </div>
+
+  </mat-drawer-content>
+</mat-drawer-container>

@@ -1,0 +1,36 @@
+.TITLE{
+  padding: 0px 35px;
+  cursor: pointer;
+} 
+
+.TITLE:hover{
+  transition: 0.5s;
+  transform: scale(1.05);
+} 
+
+.TITLE b{
+  font-size: 35px;
+}
+
+.layout-container{
+  min-height: 94vh;
+  overflow: hidden;
+}
+
+mat-nav-list{
+  padding: 0;
+  font-size: 5px;
+}
+
+.SelectInput{
+  width: 800px;
+}
+
+.main-content {
+  padding: 16px;
+}
+
+
+mat-toolbar{  
+  padding: 0;
+}

@@ -1,0 +1,111 @@
+import { ShopInterface } from '../app/@models/shop-interface';
+
+export const shoplist: ShopInterface[] = [
+  // 🏠 全部
+  { id: 1, name: '綜合禮盒 A', price: 500, imageUrl: './assets/商品照片.png', rating: 4.5, sell: 120, category: 'all', types: ['原味', '巧克力', '抹茶'] },
+  { id: 2, name: '綜合禮盒 B', price: 600, imageUrl: '', rating: 4.2, sell: 85, category: 'all', types: ['經典款', '豪華款'] },
+  { id: 3, name: '綜合禮盒 C', price: 800, imageUrl: '', rating: 4.8, sell: 200, category: 'all', types: ['小盒', '中盒', '大盒'] },
+  { id: 4, name: '綜合禮盒 D', price: 900, imageUrl: '', rating: 4.6, sell: 190, category: 'all', types: ['紅包裝', '金包裝'] },
+  { id: 5, name: '綜合禮盒 E', price: 700, imageUrl: '', rating: 4.7, sell: 150, category: 'all', types: ['甜味', '鹹味'] },
+  { id: 6, name: '綜合禮盒 F', price: 550, imageUrl: '', rating: 4.1, sell: 90, category: 'all', types: ['特惠組', '節慶限定'] },
+  { id: 7, name: '綜合禮盒 G', price: 650, imageUrl: '', rating: 4.3, sell: 110, category: 'all', types: ['A款', 'B款', 'C款'] },
+  { id: 8, name: '綜合禮盒 H', price: 750, imageUrl: '', rating: 4.4, sell: 130, category: 'all', types: ['豪華版', '經典版'] },
+  { id: 9, name: '綜合禮盒 I', price: 850, imageUrl: '', rating: 4.9, sell: 300, category: 'all', types: ['A禮盒', 'B禮盒'] },
+  { id: 10, name: '綜合禮盒 J', price: 1000, imageUrl: '', rating: 5.0, sell: 500, category: 'all', types: ['頂級', '特選'] },
+
+  // 📱 電子產品
+  { id: 11, name: '智慧手機', price: 15000, imageUrl: '', rating: 4.7, sell: 320, category: 'electronics', types: ['128GB 黑', '256GB 白', '512GB 藍'] },
+  { id: 12, name: '筆記型電腦', price: 32000, imageUrl: '', rating: 4.6, sell: 150, category: 'electronics', types: ['i5 16GB', 'i7 32GB'] },
+  { id: 13, name: '藍牙耳機', price: 2500, imageUrl: '', rating: 4.5, sell: 420, category: 'electronics', types: ['黑色', '白色', '粉色'] },
+  { id: 14, name: '電視機', price: 28000, imageUrl: '', rating: 4.8, sell: 80, category: 'electronics', types: ['50吋', '65吋', '75吋'] },
+  { id: 15, name: '遊戲主機', price: 12000, imageUrl: '', rating: 4.9, sell: 260, category: 'electronics', types: ['標準版', '數位版'] },
+  { id: 16, name: '智慧手錶', price: 8000, imageUrl: '', rating: 4.3, sell: 130, category: 'electronics', types: ['黑色', '銀色', '粉金'] },
+  { id: 17, name: '相機', price: 22000, imageUrl: '', rating: 4.4, sell: 95, category: 'electronics', types: ['單鏡', '雙鏡', '專業款'] },
+  { id: 18, name: '機械鍵盤', price: 3500, imageUrl: '', rating: 4.6, sell: 170, category: 'electronics', types: ['青軸', '紅軸', '靜音軸'] },
+  { id: 19, name: '顯示器', price: 12000, imageUrl: '', rating: 4.5, sell: 140, category: 'electronics', types: ['24吋', '27吋', '32吋'] },
+  { id: 20, name: '行動電源', price: 1200, imageUrl: '', rating: 4.2, sell: 280, category: 'electronics', types: ['10000mAh', '20000mAh'] },
+
+  // 👕 服飾
+  { id: 21, name: '休閒T恤', price: 500, imageUrl: '', rating: 4.3, sell: 180, category: 'clothes', types: ['白', '黑', '藍', '紅'] },
+  { id: 22, name: '牛仔褲', price: 1200, imageUrl: '', rating: 4.4, sell: 220, category: 'clothes', types: ['S', 'M', 'L', 'XL'] },
+  { id: 23, name: '運動鞋', price: 2500, imageUrl: '', rating: 4.6, sell: 300, category: 'clothes', types: ['黑白', '藍白', '灰'] },
+  { id: 24, name: '外套', price: 3000, imageUrl: '', rating: 4.5, sell: 150, category: 'clothes', types: ['黑色', '灰色', '卡其'] },
+  { id: 25, name: '襯衫', price: 1500, imageUrl: '', rating: 4.2, sell: 200, category: 'clothes', types: ['白色', '藍色', '條紋'] },
+  { id: 26, name: '連帽衫', price: 1800, imageUrl: '', rating: 4.5, sell: 210, category: 'clothes', types: ['黑', '灰', '紅'] },
+  { id: 27, name: '短褲', price: 900, imageUrl: '', rating: 4.1, sell: 170, category: 'clothes', types: ['S', 'M', 'L'] },
+  { id: 28, name: '長裙', price: 2200, imageUrl: '', rating: 4.4, sell: 140, category: 'clothes', types: ['紅', '黑', '白'] },
+  { id: 29, name: '西裝', price: 6500, imageUrl: '', rating: 4.7, sell: 100, category: 'clothes', types: ['黑色', '深藍', '灰色'] },
+  { id: 30, name: '帽子', price: 700, imageUrl: '', rating: 4.3, sell: 250, category: 'clothes', types: ['黑', '白', '藍', '紅'] },
+
+  // 🍔 食品
+  { id: 31, name: '泡麵', price: 50, imageUrl: '', rating: 4.2, sell: 600, category: 'food', types: ['原味', '辣味', '海鮮'] },
+  { id: 32, name: '洋芋片', price: 80, imageUrl: '', rating: 4.3, sell: 500, category: 'food', types: ['原味', '海苔', '起司'] },
+  { id: 33, name: '巧克力', price: 120, imageUrl: '', rating: 4.7, sell: 400, category: 'food', types: ['牛奶', '黑巧克力', '白巧克力'] },
+  { id: 34, name: '牛奶', price: 100, imageUrl: '', rating: 4.5, sell: 350, category: 'food', types: ['全脂', '低脂', '無糖'] },
+  { id: 35, name: '咖啡', price: 200, imageUrl: '', rating: 4.6, sell: 300, category: 'food', types: ['拿鐵', '美式', '摩卡'] },
+  { id: 36, name: '冰淇淋', price: 150, imageUrl: '', rating: 4.8, sell: 280, category: 'food', types: ['香草', '草莓', '巧克力'] },
+  { id: 37, name: '漢堡', price: 120, imageUrl: '', rating: 4.1, sell: 450, category: 'food', types: ['牛肉', '雞肉', '豬肉'] },
+  { id: 38, name: '壽司', price: 300, imageUrl: '', rating: 4.9, sell: 150, category: 'food', types: ['鮭魚', '鮪魚', '玉子燒'] },
+  { id: 39, name: '牛排', price: 600, imageUrl: '', rating: 4.8, sell: 100, category: 'food', types: ['五分熟', '七分熟', '全熟'] },
+  { id: 40, name: '水果禮盒', price: 800, imageUrl: '', rating: 4.7, sell: 90, category: 'food', types: ['綜合', '熱帶', '蘋果組'] },
+
+  // 🐶 寵物用品
+  { id: 41, name: '狗飼料', price: 900, imageUrl: '', rating: 4.6, sell: 200, category: 'pet', types: ['小型犬', '中型犬', '大型犬'] },
+  { id: 42, name: '貓飼料', price: 850, imageUrl: '', rating: 4.7, sell: 180, category: 'pet', types: ['幼貓', '成貓', '老貓'] },
+  { id: 43, name: '貓砂', price: 500, imageUrl: '', rating: 4.4, sell: 160, category: 'pet', types: ['礦砂', '豆腐砂', '木屑砂'] },
+  { id: 44, name: '狗項圈', price: 300, imageUrl: '', rating: 4.5, sell: 140, category: 'pet', types: ['紅', '藍', '黑'] },
+  { id: 45, name: '寵物玩具球', price: 200, imageUrl: '', rating: 4.3, sell: 130, category: 'pet', types: ['小號', '中號', '大號'] },
+  { id: 46, name: '貓抓板', price: 600, imageUrl: '', rating: 4.6, sell: 150, category: 'pet', types: ['直立式', '臥式'] },
+  { id: 47, name: '狗窩', price: 1500, imageUrl: '', rating: 4.7, sell: 120, category: 'pet', types: ['S', 'M', 'L'] },
+  { id: 48, name: '貓屋', price: 1300, imageUrl: '', rating: 4.8, sell: 100, category: 'pet', types: ['單層', '雙層'] },
+  { id: 49, name: '寵物零食', price: 350, imageUrl: '', rating: 4.4, sell: 170, category: 'pet', types: ['雞肉', '鮭魚', '牛肉'] },
+  { id: 50, name: '水族箱', price: 5000, imageUrl: '', rating: 4.9, sell: 80, category: 'pet', types: ['小型', '中型', '大型'] },
+
+  // 🚗 汽車配件
+  { id: 51, name: '行車紀錄器', price: 3500, imageUrl: '', rating: 4.7, sell: 200, category: 'car', types: ['1080p', '2K', '4K'] },
+  { id: 52, name: '車用吸塵器', price: 1800, imageUrl: '', rating: 4.5, sell: 150, category: 'car', types: ['有線', '無線'] },
+  { id: 53, name: '導航儀', price: 8000, imageUrl: '', rating: 4.6, sell: 120, category: 'car', types: ['標準版', '豪華版'] },
+  { id: 54, name: '車用冰箱', price: 2500, imageUrl: '', rating: 4.4, sell: 100, category: 'car', types: ['15L', '25L', '40L'] },
+  { id: 55, name: '方向盤套', price: 600, imageUrl: '', rating: 4.3, sell: 130, category: 'car', types: ['皮革', '布料'] },
+  { id: 56, name: '車用手機架', price: 400, imageUrl: '', rating: 4.5, sell: 250, category: 'car', types: ['吸盤式', '出風口式'] },
+  { id: 57, name: '雨刷', price: 350, imageUrl: '', rating: 4.2, sell: 220, category: 'car', types: ['18吋', '20吋', '22吋'] },
+  { id: 58, name: '汽車香氛', price: 300, imageUrl: '', rating: 4.6, sell: 180, category: 'car', types: ['松木', '檸檬', '海洋'] },
+  { id: 59, name: '車罩', price: 1200, imageUrl: '', rating: 4.4, sell: 90, category: 'car', types: ['轎車用', '休旅車用'] },
+  { id: 60, name: '行李架', price: 4500, imageUrl: '', rating: 4.7, sell: 70, category: 'car', types: ['鋁合金', '碳纖維'] },
+
+  // 📚 書籍雜誌
+  { id: 61, name: '科幻小說', price: 350, imageUrl: '', rating: 4.7, sell: 300, category: 'book', types: ['平裝', '精裝'] },
+  { id: 62, name: '歷史書籍', price: 400, imageUrl: '', rating: 4.6, sell: 250, category: 'book', types: ['古代史', '近代史'] },
+  { id: 63, name: '漫畫套書', price: 1500, imageUrl: '', rating: 4.8, sell: 220, category: 'book', types: ['第一輯', '第二輯', '完全版'] },
+  { id: 64, name: '時尚雜誌', price: 200, imageUrl: '', rating: 4.3, sell: 400, category: 'book', types: ['一月號', '二月號', '三月號'] },
+  { id: 65, name: '烹飪書', price: 500, imageUrl: '', rating: 4.4, sell: 180, category: 'book', types: ['中式料理', '西式料理'] },
+  { id: 66, name: '心理學書籍', price: 450, imageUrl: '', rating: 4.6, sell: 160, category: 'book', types: ['入門篇', '進階篇'] },
+  { id: 67, name: '文學經典', price: 600, imageUrl: '', rating: 4.9, sell: 140, category: 'book', types: ['原文版', '中譯版'] },
+  { id: 68, name: '旅遊指南', price: 550, imageUrl: '', rating: 4.5, sell: 130, category: 'book', types: ['亞洲', '歐洲', '美洲'] },
+  { id: 69, name: '攝影書籍', price: 700, imageUrl: '', rating: 4.7, sell: 110, category: 'book', types: ['風景', '人像'] },
+  { id: 70, name: '理財書', price: 500, imageUrl: '', rating: 4.3, sell: 150, category: 'book', types: ['投資', '財務規劃'] },
+
+  // 🧸 玩具
+  { id: 71, name: '積木組合', price: 1200, imageUrl: '', rating: 4.8, sell: 400, category: 'toy', types: ['小組', '中組', '大組'] },
+  { id: 72, name: '洋娃娃', price: 800, imageUrl: '', rating: 4.5, sell: 350, category: 'toy', types: ['粉紅裙', '藍裙', '校服款'] },
+  { id: 73, name: '遙控車', price: 1500, imageUrl: '', rating: 4.6, sell: 300, category: 'toy', types: ['越野款', '賽車款'] },
+  { id: 74, name: '拼圖', price: 400, imageUrl: '', rating: 4.3, sell: 270, category: 'toy', types: ['500片', '1000片'] },
+  { id: 75, name: '玩具槍', price: 900, imageUrl: '', rating: 4.2, sell: 240, category: 'toy', types: ['水彈', '泡沫彈'] },
+  { id: 76, name: '搖搖馬', price: 1300, imageUrl: '', rating: 4.7, sell: 180, category: 'toy', types: ['木製', '塑膠'] },
+  { id: 77, name: '娃娃屋', price: 2500, imageUrl: '', rating: 4.9, sell: 160, category: 'toy', types: ['豪華版', '經典版'] },
+  { id: 78, name: '樂器玩具', price: 700, imageUrl: '', rating: 4.4, sell: 200, category: 'toy', types: ['鼓', '鋼琴', '吉他'] },
+  { id: 79, name: '飛機模型', price: 900, imageUrl: '', rating: 4.5, sell: 190, category: 'toy', types: ['民航機', '戰鬥機'] },
+  { id: 80, name: '恐龍公仔', price: 650, imageUrl: '', rating: 4.3, sell: 210, category: 'toy', types: ['霸王龍', '三角龍', '迅猛龍'] },
+
+  // 🏡 居家生活
+  { id: 81, name: '枕頭', price: 600, imageUrl: '', rating: 4.4, sell: 250, category: 'home', types: ['羽絨', '記憶棉', '乳膠'] },
+  { id: 82, name: '床單', price: 900, imageUrl: '', rating: 4.5, sell: 240, category: 'home', types: ['單人', '雙人', '加大'] },
+  { id: 83, name: '地毯', price: 1200, imageUrl: '', rating: 4.3, sell: 180, category: 'home', types: ['灰', '米', '藍'] },
+  { id: 84, name: '燈具', price: 1800, imageUrl: '', rating: 4.6, sell: 200, category: 'home', types: ['桌燈', '立燈', '吊燈'] },
+  { id: 85, name: '餐具組', price: 1000, imageUrl: '', rating: 4.7, sell: 190, category: 'home', types: ['4人組', '6人組', '8人組'] },
+  { id: 86, name: '水壺', price: 500, imageUrl: '', rating: 4.2, sell: 230, category: 'home', types: ['不鏽鋼', '玻璃', '塑膠'] },
+  { id: 87, name: '掃地機器人', price: 9500, imageUrl: '', rating: 4.8, sell: 170, category: 'home', types: ['標準版', '進階版'] },
+  { id: 88, name: '窗簾', price: 1500, imageUrl: '', rating: 4.5, sell: 160, category: 'home', types: ['遮光', '透光'] },
+  { id: 89, name: '收納箱', price: 800, imageUrl: '', rating: 4.4, sell: 200, category: 'home', types: ['小', '中', '大'] },
+  { id: 90, name: '香氛蠟燭', price: 600, imageUrl: '', rating: 4.6, sell: 210, category: 'home', types: ['玫瑰', '檀香', '薰衣草'] },
+];

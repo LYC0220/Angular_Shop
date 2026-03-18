@@ -1,0 +1,75 @@
+
+
+<main>
+    <mat-toolbar class="fs-2 d-flex justify-content-between title">
+        <b>AngularShop | 購物車</b>
+    </mat-toolbar>
+
+    <div class="table_div">
+    <table mat-table [dataSource]="dataSource" class="mat-elevation-z8">
+
+    <!-- Checkbox Column -->
+    <ng-container matColumnDef="select">
+        <th mat-header-cell *matHeaderCellDef>
+        <mat-checkbox (change)="$event ? toggleAllRows() : null"
+                        [checked]="selection.hasValue() && isAllSelected()"
+                        [indeterminate]="selection.hasValue() && !isAllSelected()"
+                        [aria-label]="checkboxLabel()">
+        </mat-checkbox>
+        </th>
+        <td mat-cell *matCellDef="let row">
+        <mat-checkbox (click)="$event.stopPropagation()"
+                        (change)="$event ? selection.toggle(row) : null"
+                        [checked]="selection.isSelected(row)"
+                        [aria-label]="checkboxLabel(row)">
+        </mat-checkbox>
+        </td>
+    </ng-container>
+
+    <!-- Name Column -->
+    <ng-container matColumnDef="name">
+        <th mat-header-cell *matHeaderCellDef> <b>商品名稱</b> </th>
+        <td mat-cell *matCellDef="let element"> <p>{{element.name}}</p> </td>
+    </ng-container>
+
+        <!-- Symbol Column -->
+    <ng-container matColumnDef="symbol">
+        <th mat-header-cell *matHeaderCellDef> <b>購買數量</b> </th>
+        <td mat-cell *matCellDef="let element"> <p>{{element.symbol}}</p> </td>
+    </ng-container>
+
+    <!-- Weight Column -->
+    <ng-container matColumnDef="weight">
+        <th mat-header-cell *matHeaderCellDef> <b>商品價格</b> </th>
+        <td mat-cell *matCellDef="let element"> <p>{{element.weight}}</p></td>
+    </ng-container>
+
+    <ng-container matColumnDef="position">
+        <th mat-header-cell *matHeaderCellDef> <b>總計</b> </th>
+        <td mat-cell *matCellDef="let element"> <p>{{element.position}}</p> </td>
+    </ng-container>
+
+    <ng-container matColumnDef="Imgurl">
+        <th mat-header-cell *matHeaderCellDef> <b>商品照片</b> </th>
+        <td mat-cell *matCellDef="let element">
+            <img src="{{element.Imgurl}}" class="table_img">
+        </td>
+    </ng-container>
+
+    <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+    <tr mat-row *matRowDef="let row; columns: displayedColumns;"
+        (click)="selection.toggle(row)">
+    </tr>
+    </table>
+    </div>
+
+    <div class="button_div">
+        
+        <div><b>總金額:$0 (總計商品:0)</b></div>
+        <div>
+            <button type="button" class="btn btn-secondary btn-lg">繼續購物</button>
+            <button type="button" class="btn btn-dark btn-lg">前往結帳</button>
+        </div>
+    </div>
+
+</main>

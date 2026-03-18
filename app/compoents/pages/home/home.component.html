@@ -1,0 +1,24 @@
+@if(showFilter){
+<app-home-select (filterChanged)="onFilterChanged($event)"></app-home-select>
+}
+<section>
+    @for(shop of filteredShopList; track $index){
+        <mat-card appearance = "outlined" (click)="navigateToShop(shop.id)">
+            <img mat-card-image src="../../../../assets/商品照片.png" alt="../../../../assets/商品照片.png">
+            <mat-card-header>
+                <mat-card-title>{{shop.name}}</mat-card-title>
+            </mat-card-header>
+            <mat-card-content>
+                <p>${{shop.price}}</p>
+            </mat-card-content>
+            <mat-card-actions class="dflex justify-content-between">
+                <p>⭐{{shop.rating}}</p>
+                <p>已售出: {{shop.sell}}</p>
+            </mat-card-actions>
+            <mat-card-actions align="end">
+                <button type="button" class="btn btn-secondary m-1 w-50">加入購物車</button>
+                <button type="button" class="btn btn-outline-secondary m-1 w-50">了解更多</button>
+            </mat-card-actions>
+        </mat-card>
+    }
+</section>
